@@ -7,13 +7,6 @@ void midpoint_value() {
     (void)mid;
 }
 
-void sum_pair() {
-    int left = 3;
-    int right = 9;
-    int total = left + right;
-    (void)total;
-}
-
 void absolute_diff() {
     int a = 41, b = 90;
     int diff = (a > b) ? (a - b) : (b - a);
@@ -27,17 +20,16 @@ void shift_right() {
 }
 
 extern "C" int bright_quartz();
-extern "C" void swift_fjord();
-extern "C" void cobalt_willow();
-extern "C" void gentle_canyon();
+extern "C" void serene_harbor();
+extern "C" void lunar_beacon();
+extern "C" void lucid_beacon();
 
 int main() {
     midpoint_value();
-    sum_pair();
     absolute_diff();
     shift_right();
-    swift_fjord();
-    cobalt_willow();
-    gentle_canyon();
+    serene_harbor();
+    lunar_beacon();
+    lucid_beacon();
     return bright_quartz();
 }
