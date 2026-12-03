@@ -19,17 +19,33 @@ void shift_right() {
     (void)shifted;
 }
 
+void sum_pair() {
+    int left = 3;
+    int right = 9;
+    int total = left + right;
+    (void)total;
+}
+
+void integer_sqrt() {
+    int n = 50;
+    int root = 0;
+    while ((root + 1) * (root + 1) <= n) root += 1;
+    (void)root;
+}
+
 extern "C" int bright_quartz();
-extern "C" void serene_harbor();
-extern "C" void lunar_beacon();
-extern "C" void lucid_beacon();
+extern "C" void cedar_fjord();
+extern "C" void amber_bridge();
+extern "C" void swift_compass();
 
 int main() {
     midpoint_value();
     absolute_diff();
     shift_right();
-    serene_harbor();
-    lunar_beacon();
-    lucid_beacon();
+    sum_pair();
+    integer_sqrt();
+    cedar_fjord();
+    amber_bridge();
+    swift_compass();
     return bright_quartz();
 }
